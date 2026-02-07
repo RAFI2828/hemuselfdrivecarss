@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Self Drive Cars</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#111;
+  color:#fff;
+}
+
+/* HEADER */
+header{
+  height:100vh;
+  background:linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.8)),
+  url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:20px;
+}
+
+header h1{
+  font-size:40px;
+  color:#f4c430;
+}
+
+header p{
+  margin-top:10px;
+  opacity:.9;
+}
+
+.main-buttons{
+  margin-top:25px;
+}
+
+.main-buttons a{
+  display:inline-block;
+  margin:10px;
+  padding:14px 28px;
+  border-radius:30px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+.call{
+  background:#f4c430;
+  color:#000;
+}
+
+.whatsapp{
+  border:2px solid #f4c430;
+  color:#f4c430;
+}
+
+/* SECTIONS */
+section{
+  padding:50px 20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+section h2{
+  text-align:center;
+  color:#f4c430;
+  margin-bottom:30px;
+}
+
+/* CARS */
+.cars{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.car{
+  background:#222;
+  border-radius:15px;
+  overflow:hidden;
+}
+
+.car img{
+  width:100%;
+  height:170px;
+  object-fit:cover;
+}
+
+.car div{
+  padding:15px;
+}
+
+.car h3{
+  color:#f4c430;
+  margin-bottom:5px;
+}
+
+/* MAP */
+iframe{
+  width:100%;
+  height:350px;
+  border:0;
+  border-radius:15px;
+}
+
+/* FOOTER */
+footer{
+  background:#000;
+  text-align:center;
+  padding:20px;
+  font-size:14px;
+}
+
+/* FLOATING BUTTONS - LOWER */
+.float-btn{
+  position:fixed;
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:24px;
+  color:#fff;
+  text-decoration:none;
+  box-shadow:0 6px 20px rgba(0,0,0,.5);
+  z-index:999;
+}
+
+.float-whatsapp{
+  left:15px;
+  bottom:90px;
+  background:#25d366;
+}
+
+.float-call{
+  right:15px;
+  bottom:90px;
+  background:#0077cc;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div>
+    <h1>SELF DRIVE CARS</h1>
+    <p>Best Self Drive Cars in Your City</p>
+
+    <div class="main-buttons">
+      <a href="tel:9949072676" class="call">📞 Call Now</a>
+      <a href="https://wa.me/919949072676" class="whatsapp">💬 WhatsApp</a>
+    </div>
+  </div>
+</header>
+
+<section>
+<h2>Available Cars</h2>
+<div class="cars">
+
+<div class="car">
+<img src="images/swift-dzire.jpg" alt="Swift Dzire Self Drive">
+<div>
+<h3>Swift</h3>
+<p>₹1800 / 24 Hours</p>
+</div>
+</div>
+
+<div class="car">
+ <img src="images/baleno.jpg" alt="Baleno Self Drive">
+<div>
+<h3>Baleno</h3>
+<p>₹2000 / 24 Hours</p>
+</div>
+</div>
+
+<div class="car">
+<img src="images/ertiga.jpg" alt="Ertiga 7 Seater">
+<div>
+<h3>Ertiga</h3>
+<p>₹3000 / 24 Hours</p>
+</div>
+</div>
+
+<div class="car">
+ <img src="images/crysta.jpg" alt="Innova Crysta">
+<div>
+<h3>Innova Crysta</h3>
+<p>₹4000 / 24 Hours</p>
+</div>
+</div>
+<div class="car">
+  <img src="images/fortuner.jpg" alt="Fortuner">
+  <div>
+    <h3>Fortuner</h3>
+    <p>₹7000 / 24 Hours</p>
+  </div>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>Our Location</h2>
+<iframe src="https://www.google.com/maps?q=tirupati&output=embed"></iframe>
+</section>
+
+<footer>
+300 KM per day • 24 Hours = 1 Day<br>
+© 2026 Self Drive Cars
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919949072676" class="float-btn float-whatsapp">💬</a>
+<a href="tel:9949072676" class="float-btn float-call">📞</a>
+
+</body>
+</html>
